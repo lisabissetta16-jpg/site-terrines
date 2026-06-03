@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Hanken+Grotesk:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", Georgia, ui-serif, serif;
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #001629;
+  --color-primary-container: #002b49;
+  --color-secondary-gold: #735c00;
+  --color-gold: #d4af37;
+  --color-sand: #f4f1ea;
+  --color-sand-light: #fdfdfd;
+  
+  --radius-custom: 4px;
+}
+
+/* Custom smooth scrolling and page styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-sand-light);
+  color: var(--color-primary);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Luxury border separator */
+.luxury-border-separator {
+  position: relative;
+}
+
+.luxury-border-separator::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 2px;
+  background-color: #735c00;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f1ea;
+}
+::-webkit-scrollbar-thumb {
+  background: #002b49;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #735c00;
+}
+

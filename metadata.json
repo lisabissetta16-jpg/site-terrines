@@ -1,0 +1,6 @@
+{
+  "name": "L'Écume des Jours",
+  "description": "Boutique gastronomique maritime artisanale proposant des terrines d'exception inspirées des côtes de l'Atlantique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
